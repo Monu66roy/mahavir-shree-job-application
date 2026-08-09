@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Admin - Job Applications | Mahavir Shree International</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="page admin-page">
+
+    <!-- ================= LOGIN ================= -->
+    <div class="card login-card" id="loginCard">
+      <div class="form-header">
+        <div class="brand-logo">
+          <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#0b6e6e"/><path d="M12 7v6l4 2" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div>
+          <h1>Admin Login</h1>
+          <p class="brand-sub">Job Applications Dashboard</p>
+        </div>
+      </div>
+      <div class="form-body">
+        <p class="subtitle">Sign in with your admin email and password to view, manage, and export submitted applications.</p>
+
+        <form id="loginForm">
+          <div class="login-field">
+            <label for="adminEmail">Email</label>
+            <input type="email" id="adminEmail" placeholder="admin@mahavirshree.com" autocomplete="username" required />
+          </div>
+          <div class="login-field">
+            <label for="adminPassword">Password</label>
+            <input type="password" id="adminPassword" placeholder="Enter admin password" autocomplete="current-password" required />
+          </div>
+          <div class="step-actions" style="margin-top:8px;">
+            <button type="submit" id="loginBtn" class="btn-next">Sign In</button>
+          </div>
+        </form>
+        <p id="loginStatus" class="status"></p>
+      </div>
+    </div>
+
+    <!-- ================= DASHBOARD ================= -->
+    <div id="dashboard" style="display:none;">
+
+      <div class="card">
+        <div class="form-header">
+          <div class="brand-logo">
+            <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#0b6e6e"/><path d="M7 12.5l3 3 7-7" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div style="flex:1;">
+            <h1>Job Applications — Admin</h1>
+            <p class="brand-sub" id="loggedInAs">Mahavir Shree International</p>
+          </div>
+          <button id="logoutBtn" class="btn-logout">Log out</button>
+        </div>
+
+        <div class="form-body">
+
+          <div class="stat-cards">
+            <div class="stat-card"><div class="num" id="statTotal">0</div><div class="lbl">Total Applications</div></div>
+            <div class="stat-card"><div class="num" id="statToday">0</div><div class="lbl">Submitted Today</div></div>
+            <div class="stat-card"><div class="num" id="statDepts">0</div><div class="lbl">Departments Applied To</div></div>
+          </div>
+
+          <div class="records-header">
+            <h2>Submitted Applications (<span id="recordCount">0</span>)</h2>
+            <div class="export-group">
+              <button id="downloadCsvBtn" class="btn-csv">Download CSV</button>
+              <button id="downloadXlsxBtn" class="btn-xlsx">Download Excel</button>
+              <button id="downloadPdfBtn" class="btn-pdf">Download PDF</button>
+              <button id="refreshBtn" class="btn-back">Refresh</button>
+            </div>
+          </div>
+
+          <div class="search-bar">
+            <input type="text" id="searchInput" placeholder="Search by name, email, department, or position..." />
+          </div>
+
+          <div class="table-wrap">
+            <table id="recordsTable">
+              <thead>
+                <tr>
+                  <th>Name</th>
+                  <th>Email</th>
+                  <th>Phone</th>
+                  <th>Department</th>
+                  <th>Job Level</th>
+                  <th>Position</th>
+                  <th>Experience</th>
+                  <th>Submitted At</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="recordsBody"></tbody>
+            </table>
+            <p class="empty-state" id="emptyState" style="display:none;">No applications submitted yet.</p>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- View detail modal -->
+  <div class="modal-backdrop" id="viewModal" style="display:none;">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3>Application Details</h3>
+        <button class="modal-close" id="closeViewModal">&times;</button>
+      </div>
+      <div class="modal-body" id="viewModalBody"></div>
+      <div class="modal-footer">
+        <button class="btn-rowpdf" id="viewModalPdfBtn">Download PDF</button>
+        <button class="btn-back" id="closeViewModal2">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Edit modal -->
+  <div class="modal-backdrop" id="editModal" style="display:none;">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3>Edit Application</h3>
+        <button class="modal-close" id="closeEditModal">&times;</button>
+      </div>
+      <div class="modal-body" id="editModalBody"></div>
+      <div class="modal-footer">
+        <button class="btn-back" id="cancelEditBtn">Cancel</button>
+        <button class="btn-next" id="saveEditBtn">Save Changes</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>

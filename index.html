@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Job Applications Form - Mahavir Shree International</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="page">
+    <div class="card">
+
+      <div class="progress-wrap"><div class="progress-bar" id="progressBar"></div></div>
+
+      <div class="form-header">
+        <div class="brand-logo">
+          <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#0b6e6e"/><path d="M7 12.5l3 3 7-7" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div>
+          <h1>Job Applications Form</h1>
+          <p class="brand-sub">Mahavir Shree International</p>
+        </div>
+      </div>
+
+      <form id="jobForm" novalidate>
+
+        <!-- ================= STEP 0 : WELCOME + APPLICANT DETAILS ================= -->
+        <div class="form-step" data-step="0">
+          <div class="form-body">
+            <div class="intro-box">
+              <p><strong>Welcome to the Team!!</strong></p>
+              <p>This form is designed to collect standardized candidate information to support MSIPL's recruitment and initial screening process. It enables HR to understand the applicant's career interest, professional experience, educational background, skills, and language proficiency and to route the application to the appropriate department and hiring team.</p>
+              <p><strong>Please provide complete, accurate, and truthful information in all sections of the form. Any false, incomplete, misleading, or inconsistent information may result in the application not being considered for further recruitment or selection processes.</strong></p>
+            </div>
+            <p class="privacy-note">When you submit this form, it will not automatically collect your details like name and email address unless you provide it yourself.</p>
+            <p class="required-note">* Required</p>
+
+            <h2 class="section-title">Applicants Details</h2>
+            <p class="section-desc">Please provide your basic contact information accurately so that MSIPL can communicate with you regarding your application and recruitment process.</p>
+
+            <div class="field">
+              <label for="fullName"><span class="q-num">1.</span> Full name<span class="q-required">*</span></label>
+              <input type="text" id="fullName" name="fullName" placeholder="Enter your answer" />
+              <p class="error-msg">This question is required.</p>
+            </div>
+
+            <div class="field">
+              <label for="email"><span class="q-num">2.</span> Email Address<span class="q-required">*</span></label>
+              <input type="email" id="email" name="email" placeholder="Enter your answer" />
+              <p class="error-msg">Please enter a valid email address.</p>
+            </div>
+
+            <div class="field">
+              <label for="phone"><span class="q-num">3.</span> Phone Number<span class="q-required">*</span></label>
+              <input type="tel" id="phone" name="phone" placeholder="Enter your answer" />
+              <p class="error-msg">This question is required.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- ================= STEP 1 : ROLE OF INTEREST ================= -->
+        <div class="form-step" data-step="1" hidden>
+          <div class="form-body">
+            <p class="required-note">* Required</p>
+            <h2 class="section-title">Role of Interest</h2>
+            <p class="section-desc">Select the department and job level that best match your career interest and experience, and mention the specific position you would like to be considered for.</p>
+
+            <div class="field">
+              <label class="q-label"><span class="q-num">4.</span> Select the department where you want to work<span class="q-required">*</span></label>
+              <div class="radio-list" id="deptList">
+                <label class="radio-option"><input type="radio" name="department" value="Business Development & Commercial"> Business Development & Commercial</label>
+                <label class="radio-option"><input type="radio" name="department" value="Engineering & Design"> Engineering & Design</label>
+                <label class="radio-option"><input type="radio" name="department" value="Project Management Office"> Project Management Office</label>
+                <label class="radio-option"><input type="radio" name="department" value="Project Executions"> Project Executions</label>
+                <label class="radio-option"><input type="radio" name="department" value="Service, O&M & AMC"> Service, O&M & AMC</label>
+                <label class="radio-option"><input type="radio" name="department" value="Supply Chain"> Supply Chain</label>
+                <label class="radio-option"><input type="radio" name="department" value="Admin & HR"> Admin & HR</label>
+                <label class="radio-option"><input type="radio" name="department" value="Legal & Contract"> Legal & Contract</label>
+                <label class="radio-option"><input type="radio" name="department" value="Finanance"> Finanance</label>
+                <label class="radio-option"><input type="radio" name="department" value="Digital Systems & Automation"> Digital Systems & Automation</label>
+                <label class="radio-option"><input type="radio" name="department" value="Other" id="deptOther"> Other</label>
+              </div>
+              <p class="error-msg">This question is required.</p>
+            </div>
+
+            <div class="field" id="deptOtherField" style="display:none;">
+              <label for="departmentOther"><span class="q-num">5.</span> If Other, Please specify the interested department name<span class="q-required">*</span></label>
+              <input type="text" id="departmentOther" name="departmentOther" placeholder="Enter your answer" />
+              <p class="error-msg">This question is required.</p>
+            </div>
+
+            <div class="field">
+              <label class="q-label"><span class="q-num">6.</span> Interested Job Level<span class="q-required">*</span></label>
+              <div class="radio-list" id="levelList">
+                <label class="radio-option"><input type="radio" name="jobLevel" value="Intern"> Intern</label>
+                <label class="radio-option"><input type="radio" name="jobLevel" value="Trainee"> Trainee</label>
+                <label class="radio-option"><input type="radio" name="jobLevel" value="Associate"> Associate</label>
+                <label class="radio-option"><input type="radio" name="jobLevel" value="Assistant"> Assistant</label>
+                <label class="radio-option"><input type="radio" name="jobLevel" value="Officer"> Officer</label>
+                <label class="radio-option"><input type="radio" name="jobLevel" value="Manager"> Manager</label>
+                <label class="radio-option"><input type="radio" name="jobLevel" value="HOD"> HOD</label>
+                <label class="radio-option"><input type="radio" name="jobLevel" value="Other" id="levelOther"> Other</label>
+              </div>
+              <p class="error-msg">This question is required.</p>
+            </div>
+
+            <div class="field" id="levelOtherField" style="display:none;">
+              <label for="jobLevelOther"><span class="q-num">7.</span> If Other, Please specify the interested Job Level name<span class="q-required">*</span></label>
+              <input type="text" id="jobLevelOther" name="jobLevelOther" placeholder="Enter your answer" />
+              <p class="error-msg">This question is required.</p>
+            </div>
+
+            <div class="field">
+              <label for="specificPosition"><span class="q-num">8.</span> Enter the specific position you are interested in, e.g., Sales Associate, Associate Engineer, Civil Engineer, HR Officer<span class="q-required">*</span></label>
+              <input type="text" id="specificPosition" name="specificPosition" placeholder="Enter your answer" />
+              <p class="error-msg">This question is required.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- ================= STEP 2 : PROFESSIONAL SUMMARY ================= -->
+        <div class="form-step" data-step="2" hidden>
+          <div class="form-body">
+            <p class="required-note">* Required</p>
+            <h2 class="section-title">Professional Summary</h2>
+            <p class="section-desc">Briefly describe your professional background, major strengths, and areas of expertise relevant to the position you are applying for.</p>
+
+            <div class="field">
+              <label for="professionalSummary"><span class="q-num">9.</span> Enter 2–3 sentences covering:
+                <span class="q-hint">• Current/previous professional background<br>• Main area of experience<br>• Key strengths relevant to the position</span>
+                <span class="q-required">*</span>
+              </label>
+              <textarea id="professionalSummary" name="professionalSummary" rows="4" placeholder="Enter your answer"></textarea>
+              <p class="error-msg">This question is required.</p>
+            </div>
+
+            <div class="field">
+              <label for="skills"><span class="q-num">10.</span> Enter relevant skills &amp; Expertise separated by commas<span class="q-required">*</span></label>
+              <textarea id="skills" name="skills" rows="3" placeholder="Enter your answer"></textarea>
+              <p class="error-msg">This question is required.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- ================= STEP 3 : WORK EXPERIENCE ================= -->
+        <div class="form-step" data-step="3" hidden>
+          <div class="form-body">
+            <p class="required-note">* Required</p>
+            <h2 class="section-title">Work Experience</h2>
+            <p class="section-desc">Provide details of your most relevant previous and current employment, including your position, organization, location, employment period, and key responsibilities. List your experience from most recent to oldest.</p>
+
+            <div class="field">
+              <label class="q-label"><span class="q-num">11.</span> Select the option that matches your total relevant work experience:<span class="q-required">*</span></label>
+              <div class="radio-list">
+                <label class="radio-option"><input type="radio" name="experienceRange" value="Fresher / 0-1 Years"> Fresher / 0-1 Years</label>
+                <label class="radio-option"><input type="radio" name="experienceRange" value="1-3 Years"> 1-3 Years</label>
+                <label class="radio-option"><input type="radio" name="experienceRange" value="3-5 Years"> 3-5 Years</label>
+                <label class="radio-option"><input type="radio" name="experienceRange" value="5-10 Years"> 5-10 Years</label>
+                <label class="radio-option"><input type="radio" name="experienceRange" value="10+ Years"> 10+ Years</label>
+              </div>
+              <p class="error-msg">This question is required.</p>
+            </div>
+
+            <div class="field">
+              <label for="experienceDetails"><span class="q-num">12.</span> Enter your all experience in this order:
+                <span class="q-hint">
+                  <strong>1. Job Title:</strong> Exact designation held<br>
+                  <strong>2. Company:</strong> Full company name<br>
+                  <strong>3. Location:</strong> City, Country<br>
+                  <strong>4. Employment Dates:</strong> Month/Year – Month/Year or <strong>Present</strong><br>
+                  <strong>5. Key Responsibilities:</strong> 3–5 concise responsibilities, preferably starting with action words.
+                </span>
+                <span class="q-required">*</span>
+              </label>
+              <textarea id="experienceDetails" name="experienceDetails" rows="6" placeholder="Enter your answer"></textarea>
+              <p class="error-msg">This question is required.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- ================= STEP 4 : EDUCATION ================= -->
+        <div class="form-step" data-step="4" hidden>
+          <div class="form-body">
+            <p class="required-note">* Required</p>
+            <h2 class="section-title">Education</h2>
+
+            <div class="field">
+              <label for="education"><span class="q-num">13.</span> Enter your latest three qualifications, starting with the latest.
+                <span class="q-hint">
+                  For each qualification:<br>
+                  <strong>1. Qualification/Degree:</strong> e.g., Phd, Master, Bachelor's Degree, +2<br>
+                  <strong>2. Major/Field of Study:</strong> e.g., Human Resource Management<br>
+                  <strong>3. Institution/University:</strong> Full name<br>
+                  <strong>4. Location:</strong> City, Country<br>
+                  <strong>5. Completion Year:</strong> Year completed
+                </span>
+                <span class="q-required">*</span>
+              </label>
+              <textarea id="education" name="education" rows="6" placeholder="Enter your answer"></textarea>
+              <p class="error-msg">This question is required.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- ================= STEP 5 : CERTIFICATIONS & LANGUAGES ================= -->
+        <div class="form-step" data-step="5" hidden>
+          <div class="form-body">
+            <p class="required-note">* Required</p>
+            <h2 class="section-title">Certifications &amp; Languages</h2>
+
+            <div class="field">
+              <label for="certifications"><span class="q-num">14.</span> Certifications Details
+                <span class="q-hint">For Certifications Details, enter: Certification Name – Issuing Organization – Year Obtained</span>
+              </label>
+              <textarea id="certifications" name="certifications" rows="3" placeholder="Enter your answer"></textarea>
+            </div>
+
+            <div class="field">
+              <label class="q-label"><span class="q-num">15.</span> Please rate your language proficiency using the following scale:
+                <span class="q-hint">1 – Very Basic | 2 – Basic | 3 – Intermediate | 4 – Advanced | 5 – Fluent</span>
+                <span class="q-required">*</span>
+              </label>
+              <div class="lang-table-wrap">
+                <table class="lang-table">
+                  <thead>
+                    <tr>
+                      <th></th>
+                      <th>Very Basic</th>
+                      <th>Basic</th>
+                      <th>Intermediate</th>
+                      <th>Advanced</th>
+                      <th>Fluent</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Nepali</td>
+                      <td><input type="radio" name="langNepali" value="Very Basic"></td>
+                      <td><input type="radio" name="langNepali" value="Basic"></td>
+                      <td><input type="radio" name="langNepali" value="Intermediate"></td>
+                      <td><input type="radio" name="langNepali" value="Advanced"></td>
+                      <td><input type="radio" name="langNepali" value="Fluent"></td>
+                    </tr>
+                    <tr>
+                      <td>English</td>
+                      <td><input type="radio" name="langEnglish" value="Very Basic"></td>
+                      <td><input type="radio" name="langEnglish" value="Basic"></td>
+                      <td><input type="radio" name="langEnglish" value="Intermediate"></td>
+                      <td><input type="radio" name="langEnglish" value="Advanced"></td>
+                      <td><input type="radio" name="langEnglish" value="Fluent"></td>
+                    </tr>
+                    <tr>
+                      <td>Hindi</td>
+                      <td><input type="radio" name="langHindi" value="Very Basic"></td>
+                      <td><input type="radio" name="langHindi" value="Basic"></td>
+                      <td><input type="radio" name="langHindi" value="Intermediate"></td>
+                      <td><input type="radio" name="langHindi" value="Advanced"></td>
+                      <td><input type="radio" name="langHindi" value="Fluent"></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p class="error-msg" id="langError">Please rate all three languages.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- ================= STEP 6 : DECLARATION ================= -->
+        <div class="form-step" data-step="6" hidden>
+          <div class="form-body">
+            <h2 class="section-title">Declaration</h2>
+            <p class="declaration-text">I hereby declare that the information provided in this application form is complete, accurate, truthful, and correct to the best of my knowledge. I understand that MSIPL may verify the information provided during the recruitment process. I acknowledge that any false, misleading, incomplete, or inconsistent information may result in my application being rejected or disqualification from further recruitment and selection processes.</p>
+
+            <div class="field">
+              <label class="checkbox-option">
+                <input type="checkbox" id="declaration" name="declaration">
+                I agree to the declaration above <span class="q-required">*</span>
+              </label>
+              <p class="error-msg" id="declarationError">You must agree to the declaration to submit.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Nav buttons (shared, shown/hidden per step) -->
+        <div class="form-body" style="padding-top:0;">
+          <div class="step-actions">
+            <button type="button" id="backBtn" class="btn-back" hidden>Back</button>
+            <button type="button" id="nextBtn" class="btn-next">Next</button>
+            <button type="submit" id="submitBtn" class="btn-submit" hidden>Submit</button>
+          </div>
+          <p class="form-footer-note">Never give out your password. <a href="#" onclick="return false;">Report abuse</a></p>
+          <p id="statusMsg" class="status"></p>
+        </div>
+      </form>
+
+      <!-- ================= CONFIRMATION SCREEN ================= -->
+      <div class="confirm-wrap" id="confirmScreen" hidden>
+        <svg class="confirm-check" viewBox="0 0 24 24" fill="none">
+          <circle cx="12" cy="12" r="11" fill="#eaf4f3" stroke="#0b6e6e" stroke-width="1.5"/>
+          <path d="M7 12.5l3.2 3.2L17 9" stroke="#0b6e6e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <p class="confirm-title">Your response was submitted.</p>
+        <hr class="confirm-divider">
+        <p class="confirm-sub">Important thing you can do next</p>
+        <button type="button" class="btn-restart" id="restartBtn">Submit another response</button>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
